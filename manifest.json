@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Expand All Content",
+  "version": "1.0.0",
+  "description": "Expands all collapsed sections, accordions, and 'Read More' links on the active tab for easy reading.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Expand All Collapsed Content"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
